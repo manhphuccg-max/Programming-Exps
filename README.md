@@ -1,2 +1,7 @@
-# Programming-Exps
-Store code.
+#include <iostream>
+using namespace std;
+typedef long long ll;
+int main()   	
+{ 
+    cout << "Hello World, I'm P!";
+}
